@@ -28,6 +28,8 @@ The front-end is a geoblacklight instance. Use geoblacklight search API? Doesn't
 
 There's some [wiki documentation](http://wiki.datadryad.org/Old:Dryad_API) about an OAI-PMH service but it's labeled "old". Emailing to ask about how to get data.
 
+Lori at the Dryad Helpdesk sent me a link to their REST api. Looks like the our path forward here is to GET a list of all datasets and then sift through it for any with a "Princeton" affiliation: https://datadryad.org/api/v2/docs/#/default/get_datasets
+
 ### data fields
 If the wiki is correct the data will be in dublin core.
 
@@ -47,9 +49,17 @@ None are evident. Filled in their help form to inquire.
 
 
 NIMH Data Archive
-[NIMH Data Archive](nda.nih.gov) - One of several required repositories that NIH hosts for data generated from NIH-funded projects. This is one that I know has a least some Princeton-generated data. This is a different kind of repo because it includes additional information re: funding and other relevant project data. If it's too much of an odd duck, we could leave it until another round.
+[NIMH Data Archive](https://nda.nih.gov) - One of several required repositories that NIH hosts for data generated from NIH-funded projects. This is one that I know has a least some Princeton-generated data. This is a different kind of repo because it includes additional information re: funding and other relevant project data. If it's too much of an odd duck, we could leave it until another round.
 Here is a dataset from a Princeton researcher: https://nda.nih.gov/edit_collection.html?id=2521
 
 ### endpoints
+* There is a search API (REST) but I'm not able to retrieve the given dataset by searching for "Princeton".
 
 ### data fields
+
+DataVerse
+[DataVerse](https://dataverse.harvard.edu) -- A Harvard developed domain-general repository that is distributed, with Harvard as the central hub. Many Princeton researchers use this one.
+
+Here are a couple datasets from Princeton researchers:
+https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/1FUZ0S
+https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HTMX3K
