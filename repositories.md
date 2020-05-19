@@ -32,4 +32,24 @@ There's some [wiki documentation](http://wiki.datadryad.org/Old:Dryad_API) about
 If the wiki is correct the data will be in dublin core.
 
 
-## 
+## OpenNeuro
+
+[OpenNeuro](openneuro.org) - A domain-specific repository that I know several of our neuroscience researchers use
+
+Here are a couple datasets from Princeton researchers:
+* https://openneuro.org/datasets/ds001131/versions/1.0.0
+* https://openneuro.org/datasets/ds002345/versions/1.0.1
+
+### endpoints
+None are evident. Filled in their help form to inquire.
+
+### data fields
+
+
+NIMH Data Archive
+[NIMH Data Archive](nda.nih.gov) - One of several required repositories that NIH hosts for data generated from NIH-funded projects. This is one that I know has a least some Princeton-generated data. This is a different kind of repo because it includes additional information re: funding and other relevant project data. If it's too much of an odd duck, we could leave it until another round.
+Here is a dataset from a Princeton researcher: https://nda.nih.gov/edit_collection.html?id=2521
+
+### endpoints
+
+### data fields
