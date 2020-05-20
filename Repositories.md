@@ -50,7 +50,7 @@ Here are a couple datasets from Princeton researchers:
 
 Couldn't find any info but emailed support and got some leads from Franklin:
 
-* GraphQL: We use a GraphQL API endpoint that you can submit queries to. We recently spun up a [docs](docs.openneuro.org) for more information regarding our infrastructure. Currently a WIP but is a good starting place. Our API follows the Relay spec - https://relay.dev/docs/en/graphql-server-specification.html - for constructing requests.
+* GraphQL: We use a GraphQL API endpoint that you can submit queries to. We recently spun up a [docs](https://docs.openneuro.org) for more information regarding our infrastructure. Currently a WIP but is a good starting place. Our API follows the Relay spec - https://relay.dev/docs/en/graphql-server-specification.html - for constructing requests.
   * Looking at the graphql documentation I don't see a way to get institutional affiliation
 * Google Sheets: Depending on the type of metadata you are looking for we also have a public metadata sheet (metadata.openneuro.org) that captures several fields. This is maintained by the OpenNeuro team. 
   * I looked at this and it does not include institutional affiliation.
