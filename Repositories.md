@@ -65,7 +65,10 @@ Lack of institutional affiliation data might be a blocker here; I've followed up
 Here is a dataset from a Princeton researcher: https://nda.nih.gov/edit_collection.html?id=2521
 
 ### endpoints
-* There is a search API (REST) but I'm not able to retrieve the given dataset by searching for "Princeton".
+* There is a [search API](https://nda.nih.gov/tools/apis.html) (REST) but I'm not able to retrieve the given dataset by searching for "Princeton". Emailed to ask:
+  * Whether this is the best way to harvest data
+  * why I'm getting a 401 unauthorized (docs say no authentication is required)
+  * what querystring to use to search by organization.
 
 ### data fields
 
