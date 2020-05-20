@@ -33,9 +33,8 @@ Lori at the Dryad Helpdesk sent me a link to their REST api. Looks like the our 
 
 There's some [wiki documentation](http://wiki.datadryad.org/Old:Dryad_API) about an OAI-PMH service but it's labeled "old". I emailed to ask if it's current and that's when I was recommended to use the REST api.
 
-
 ### data fields
-If the wiki is correct the data will be in dublin core.
+If the "old" wiki is correct the data will be in dublin core.
 
 
 ## OpenNeuro
@@ -48,16 +47,7 @@ Here are a couple datasets from Princeton researchers:
 
 ### endpoints
 
-Couldn't find any info but emailed support and got some leads from Franklin:
-
-* GraphQL: We use a GraphQL API endpoint that you can submit queries to. We recently spun up a [docs](https://docs.openneuro.org) for more information regarding our infrastructure. Currently a WIP but is a good starting place. Our API follows the Relay spec - https://relay.dev/docs/en/graphql-server-specification.html - for constructing requests.
-  * Looking at the graphql documentation I don't see a way to get institutional affiliation
-* Google Sheets: Depending on the type of metadata you are looking for we also have a public metadata sheet (metadata.openneuro.org) that captures several fields. This is maintained by the OpenNeuro team. 
-  * I looked at this and it does not include institutional affiliation.
-
-Lack of institutional affiliation data might be a blocker here; I've followed up.
-
-### data fields
+There's a GraphQL api but they don't collect institutional affiliation so no way to programmatically pull PU-affiliated records. See [#12](https://github.com/pulibrary/research-data-harvester/issues/12) for more details and potential not-fully-automated ways forward.
 
 
 ## NIMH Data Archive
