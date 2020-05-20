@@ -11,7 +11,7 @@ Here is a dataset from a Princeton researcher: https://zenodo.org/record/3759736
 
 ### endpoints
 * [OAI-PMH](https://developers.zenodo.org/#oai-pmh)
-  * They are open to creating custom sets; I'm contacting them: [[https://developers.zenodo.org/#sets]]
+  * They are open to [creating custom sets](https://developers.zenodo.org/#sets); I've contacted them via their support form and have an open ticket.
   * Most updates are available immediately, some few updates are only reflected in the OAI sets once an hour.
   * Records are provided in xml, `oai_datacite` schema.
 * A [REST API](https://developers.zenodo.org/) that will allow searching records is in development / testing but not currently available.
@@ -51,8 +51,11 @@ Here are a couple datasets from Princeton researchers:
 Couldn't find any info but emailed support and got some leads from Franklin:
 
 * GraphQL: We use a GraphQL API endpoint that you can submit queries to. We recently spun up a [docs](docs.openneuro.org) for more information regarding our infrastructure. Currently a WIP but is a good starting place. Our API follows the Relay spec - https://relay.dev/docs/en/graphql-server-specification.html - for constructing requests.
+  * Looking at the graphql documentation I don't see a way to get institutional affiliation
 * Google Sheets: Depending on the type of metadata you are looking for we also have a public metadata sheet (metadata.openneuro.org) that captures several fields. This is maintained by the OpenNeuro team. 
   * I looked at this and it does not include institutional affiliation.
+
+Lack of institutional affiliation data might be a blocker here; I've followed up.
 
 ### data fields
 
@@ -76,6 +79,7 @@ Here are a couple datasets from Princeton researchers:
 
 ## endpoints
 * oai-pmh: https://dataverse.harvard.edu/oai?verb=ListSets
+  * do we need to create our own "dataverse" in order to have our own set?
 
 ## data fields
 * looks like datacite
