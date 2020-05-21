@@ -72,7 +72,7 @@ Here are a couple datasets from Princeton researchers:
 
 ## endpoints
 * oai-pmh: https://dataverse.harvard.edu/oai?verb=ListSets
-  * do we need to create our own "dataverse" in order to have our own set? I emailed support.
+  * They've created a set for us called `Princeton_Authored_Datasets`
   * relevant documentation: http://guides.dataverse.org/en/latest/admin/harvestserver.html
 
 ## data fields
