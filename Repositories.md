@@ -37,6 +37,22 @@ There's some [wiki documentation](http://wiki.datadryad.org/Old:Dryad_API) about
 If the "old" wiki is correct the data will be in dublin core.
 
 
+## DataVerse
+[DataVerse](https://dataverse.harvard.edu) -- A Harvard developed domain-general repository that is distributed, with Harvard as the central hub. Many Princeton researchers use this one.
+
+Here are a couple datasets from Princeton researchers:
+* https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/1FUZ0S
+* https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HTMX3K
+
+## endpoints
+* oai-pmh: https://dataverse.harvard.edu/oai?verb=ListSets
+  * They've created a set for us called `Princeton_Authored_Datasets`
+  * relevant documentation: http://guides.dataverse.org/en/latest/admin/harvestserver.html
+
+## data fields
+* looks like datacite
+
+
 ## OpenNeuro
 
 [OpenNeuro](openneuro.org) - A domain-specific repository that I know several of our neuroscience researchers use
@@ -55,25 +71,4 @@ There's a GraphQL api but they don't collect institutional affiliation so no way
 Here is a dataset from a Princeton researcher: https://nda.nih.gov/edit_collection.html?id=2521
 
 ### endpoints
-* There is a [search API](https://nda.nih.gov/tools/apis.html) (REST) but I'm not able to retrieve the given dataset by searching for "Princeton". Emailed to ask:
-  * Whether this is the best way to harvest data
-  * why I'm getting a 401 unauthorized (docs say no authentication is required)
-  * what querystring to use to search by organization.
-
-### data fields
-
-
-## DataVerse
-[DataVerse](https://dataverse.harvard.edu) -- A Harvard developed domain-general repository that is distributed, with Harvard as the central hub. Many Princeton researchers use this one.
-
-Here are a couple datasets from Princeton researchers:
-* https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/1FUZ0S
-* https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HTMX3K
-
-## endpoints
-* oai-pmh: https://dataverse.harvard.edu/oai?verb=ListSets
-  * They've created a set for us called `Princeton_Authored_Datasets`
-  * relevant documentation: http://guides.dataverse.org/en/latest/admin/harvestserver.html
-
-## data fields
-* looks like datacite
+* There is a [search API](https://nda.nih.gov/tools/apis.html) (REST) but organization name is not provided for search. See [#13](https://github.com/pulibrary/research-data-harvester/issues/13) for more details.
