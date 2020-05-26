@@ -10,17 +10,16 @@ Table of Contents
 Here is a dataset from a Princeton researcher: https://zenodo.org/record/3759736#.Xr2UWhPYrfY
 
 ### endpoints
-* [OAI-PMH](https://developers.zenodo.org/#oai-pmh)
-  * They are open to [creating custom sets](https://developers.zenodo.org/#sets); I've contacted them via their support form and have an open ticket.
-  * Most updates are available immediately, some few updates are only reflected in the OAI sets once an hour.
-  * Records are provided in xml, `oai_datacite` schema.
-* A [REST API](https://developers.zenodo.org/) that will allow searching records is in development / testing but not currently available.
+* OAI-PMH - see [#10](https://github.com/pulibrary/research-data-harvester/issues/10) for info on why we won't use the OAI service.
+* A [REST API](https://developers.zenodo.org/) - zenodo support has recommended that the record search api is the best option for our use case.
 
-### data fields
-* appears to use https://schema.datacite.org/meta/kernel-3/index.html
+Info from Support (Alex):
 
-### sample data
-* [[https://zenodo.org/oai2d?verb=ListRecords&metadataPrefix=oai_datacite&set=openaire_data]]
+Here's an example of a search query looking for the text "Princeton" in the author affiliation field: https://zenodo.org/search?q=creators.affiliation:Princeton. I see that there are ~400 records, which means that you could also use our REST API directly to query and parse JSON responses: https://zenodo.org/api/records/?q=creators.affiliation%3APrinceton
+Using the "size" and "page" querystring parameters you could also paginate through the results.
+
+We've recently added some documentation on our "/api/records" endpoint here: https://developers.zenodo.org/#records
+
 
 
 ## Dryad
