@@ -32,8 +32,6 @@ Lori at the Dryad Helpdesk sent me a link to their REST api. Looks like the our 
 
 There's some [wiki documentation](http://wiki.datadryad.org/Old:Dryad_API) about an OAI-PMH service but it's labeled "old". I emailed to ask if it's current and that's when I was recommended to use the REST api.
 
-### data fields
-If the "old" wiki is correct the data will be in dublin core.
 
 
 ## DataVerse
