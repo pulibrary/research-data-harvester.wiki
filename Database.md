@@ -15,8 +15,7 @@
 * description / summary
 * subject / field of research
 * license
-* date created
-* date deposited
+* date (created and/or deposited)
 * data format
 
 ### analytic
