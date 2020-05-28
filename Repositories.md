@@ -1,7 +1,9 @@
-Table of Contents
+Repositories we can harvest from:
 * [Zenodo](#zenodo)
 * [Dryad](#dryad)
 * [DataVerse](#dataverse)
+
+Repositories we investigated but can't harvest from:
 * [OpenNeuro](#openneuro)
 * [NIMH Data Archive](#nimh-data-archive)
 
