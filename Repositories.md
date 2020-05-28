@@ -1,9 +1,9 @@
 Table of Contents
 * [Zenodo](#zenodo)
 * [Dryad](#dryad)
+* [DataVerse](#dataverse)
 * [OpenNeuro](#openneuro)
 * [NIMH Data Archive](#nimh-data-archive)
-* [DataVerse](#dataverse)
 
 ## Zenodo
 [Zenodo](zenodo.org) - A widely respected/used, domain-general repository
