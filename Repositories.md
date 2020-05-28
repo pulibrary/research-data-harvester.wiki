@@ -20,7 +20,8 @@ Using the "size" and "page" querystring parameters you could also paginate throu
 
 We've recently added some documentation on our "/api/records" endpoint here: https://developers.zenodo.org/#records
 
-
+### data fields
+Couldn't find documentation of this. We wrote elixir code to pull all possible fields.
 
 ## Dryad
 [Dryad](datadryad.org) - A domain-general repository that publishers are increasingly encouraging authors to use
@@ -32,6 +33,8 @@ Lori at the Dryad Helpdesk sent me a link to their REST api. Looks like the our 
 
 There's some [wiki documentation](http://wiki.datadryad.org/Old:Dryad_API) about an OAI-PMH service but it's labeled "old". I emailed to ask if it's current and that's when I was recommended to use the REST api.
 
+### data fields
+The link to the swagger api docs above does contain field-level documentation. I did find a few fields in the data that weren't documented; added those to the data fields matrix.
 
 
 ## DataVerse
@@ -47,7 +50,7 @@ Here are a couple datasets from Princeton researchers:
   * relevant documentation: http://guides.dataverse.org/en/latest/admin/harvestserver.html
 
 ## data fields
-* looks like datacite
+* A metadata crosswalk is maintained at [[https://docs.google.com/spreadsheets/d/10Luzti7svVTVKTA-px27oq3RxCUM-QbiTkm8iMd5C54/edit#gid=0]]
 
 
 ## OpenNeuro
