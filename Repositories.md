@@ -49,6 +49,9 @@ Here are a couple datasets from Princeton researchers:
 ## endpoints
 * oai-pmh: https://dataverse.harvard.edu/oai?verb=ListSets
   * They've created a set for us called `Princeton_Authored_Datasets`
+    * There's currently an encoding issue (special characters in one of the records) resulting in malformed xml. We have an open ticket and they've been quite responsive.
+    * 264 datasets are in the set
+    * The set is defined by a search query for "Princeton" in the affiliation field, so new datasets will be added to the set as they are added to the dataverse repository
   * relevant documentation: http://guides.dataverse.org/en/latest/admin/harvestserver.html
 
 ## data fields
