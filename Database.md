@@ -16,6 +16,7 @@
 * license
 * date (created and/or deposited)
 * data format
+* resource_type - add this?
 
 #### analytic
 * pageviews of dataset record in source repository
