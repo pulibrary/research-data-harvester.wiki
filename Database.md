@@ -15,6 +15,7 @@
 * subjects / field of research
 * license
 * date (created and/or deposited)
+  * More analysis needed here. We may need to collect many different kinds of dates (published, uploaded, updated, collected) and then have logic around how to pick the best one to sort by and/or display.
 * data format
 * resource_type - add this?
 
