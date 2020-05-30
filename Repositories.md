@@ -94,4 +94,4 @@ Example dataset from a Princeton researcher:
   * Query for Princeton-affiliated datasets: `search datasets where research_orgs="grid.16750.35" return datasets[all]`
 
 ## data fields
-* 
+* Documentation on available fields can be found here: https://docs.dimensions.ai/dsl/datasource-datasets.html
