@@ -2,6 +2,7 @@ Repositories we can harvest from:
 * [Zenodo](#zenodo)
 * [Dryad](#dryad)
 * [DataVerse](#dataverse)
+* [Dimensions](#dimensions)
 
 Repositories we investigated but can't harvest from:
 * [OpenNeuro](#openneuro)
@@ -58,6 +59,24 @@ Here are a couple datasets from Princeton researchers:
 * A metadata crosswalk is maintained at [[https://docs.google.com/spreadsheets/d/10Luzti7svVTVKTA-px27oq3RxCUM-QbiTkm8iMd5C54/edit#gid=0]]
 
 
+## Dimensions
+[Dimensions](https://www.dimensions.ai/) -- A service that PUL [subscribes](https://library.princeton.edu/resource/40379) to that, according to their website copy, "provides research institutions with a comprehensive, linked research information platform."
+
+Example dataset from a Princeton researcher:
+* https://app.dimensions.ai/details/publication/pub.1062470138
+
+## endpoints
+* DSL (Dimensions Search Language): https://docs.dimensions.ai/dsl/
+  * Custom query language.
+  * Can be accessed via POST requests to https://app.dimensions.ai/api/dsl.json
+  * Requires an access token in the header fields of the form `Authorization: "JWT token"`
+  * Documentation describes the process of creating a token. This requires a username and password, and for the system administrators to authorize your account for API workflows. Send a support message in the app after authenticating with your Princeton credentials. They will send you a username and password to use for token generation.
+  * A pre-generated token is stored in LastPass in the `dimensions_api_token` secure note.
+  * Query for Princeton-affiliated datasets: `search datasets where research_orgs="grid.16750.35" return datasets[all]`
+
+## data fields
+* Documentation on available fields can be found here: https://docs.dimensions.ai/dsl/datasource-datasets.html
+
 ## OpenNeuro
 
 [OpenNeuro](openneuro.org) - A domain-specific repository that I know several of our neuroscience researchers use
@@ -77,21 +96,3 @@ Here is a dataset from a Princeton researcher: https://nda.nih.gov/edit_collecti
 
 ### endpoints
 * There is a [search API](https://nda.nih.gov/tools/apis.html) (REST) but organization name is not provided for search. See [#13](https://github.com/pulibrary/research-data-harvester/issues/13) for more details.
-
-## Dimensions
-[Dimensions](https://www.dimensions.ai/) -- A service that PUL [subscribes](https://library.princeton.edu/resource/40379) to that, according to their website copy, "provides research institutions with a comprehensive, linked research information platform."
-
-Example dataset from a Princeton researcher:
-* https://app.dimensions.ai/details/publication/pub.1062470138
-
-## endpoints
-* DSL (Dimensions Search Language): https://docs.dimensions.ai/dsl/
-  * Custom query language.
-  * Can be accessed via https://app.dimensions.ai/api/dsl.json
-  * Requires an access token in the header fields of the form `Authorization: "JWT token"`
-  * Documentation describes the process of creating a token. This requires a username and password, and for the system administrators to authorize your account for API workflows. Send a support message in the app after authenticating with your Princeton credentials. They will send you a username and password to use for token generation.
-  * A pre-generated token is stored in LastPass in the `dimensions_api_token` secure note.
-  * Query for Princeton-affiliated datasets: `search datasets where research_orgs="grid.16750.35" return datasets[all]`
-
-## data fields
-* Documentation on available fields can be found here: https://docs.dimensions.ai/dsl/datasource-datasets.html
